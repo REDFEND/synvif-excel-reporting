@@ -39,7 +39,7 @@ Each demo run produces new isolated test fixtures. Each refresh uses a new log f
 | Reconciliation | PASS | PASS |
 
 - Open the actual generated [baseline workbook](evidence/baseline.xlsx) and [refreshed workbook](evidence/refreshed.xlsx). Both contain eight worksheets and three native Excel charts, verified with openpyxl and OOXML checks.
-- Original Windows test suite: **18/18 tests passed**. A deliberate failed refresh left the previous workbook byte-identical. Two input database files remained byte-identical during each reporting run.
+- Windows test suite: **18/18 tests passed again on the clean publication copy**. [Latest test-run evidence](evidence/test-run.json) · [Verified workbook data and hashes](evidence/demo-results.json). A deliberate failed refresh left the previous workbook byte-identical. Two input database files remained byte-identical during each reporting run.
 - The preview image is derived from generated workbook data, not a screenshot of native Excel.
 
 ## Implementation
