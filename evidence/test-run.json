@@ -1,0 +1,12 @@
+{
+  "verified_at": "2026-12-25T01:02:24Z",
+  "environment": "Windows, Python 3.13, pinned dependencies from existing project-local installation",
+  "command": "python -B test_workflow.py",
+  "source": "Clean publication copy; isolated synthetic test fixtures",
+  "tests_run": 18,
+  "passed": 18,
+  "failed": 0,
+  "exit_code": 0,
+  "elapsed_seconds": 64.766,
+  "output": "Ran 18 tests in 64.766s\n\nOK"
+}

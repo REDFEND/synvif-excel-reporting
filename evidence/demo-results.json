@@ -1,0 +1,189 @@
+﻿{
+    "baseline_input_hashes":  {
+                                  "orders.sqlite":  "b65d3d9b671bba81b02901b6f6744afbd4af94a41c54a634215d2ce048c8b138",
+                                  "master.sqlite":  "7d4041aada77a68604a1aa1d8db462ec30145e66595f2cec4d09fdc2e036daf4",
+                                  "config.json":  "2fa9651f598bab67c56b2a78d9d4247fa5ffd69587c428c33963777e6481aa60"
+                              },
+    "refreshed_input_hashes":  {
+                                   "orders.sqlite":  "eb99c6bd465e6f4203c64ece61a730f5269284c8ba7dcf0178b8b10f1d4ae04a",
+                                   "master.sqlite":  "1fb695bc51ae613fe750bf70461b52a763eb71b8d239217b978ddc9c4dbe0792",
+                                   "config.json":  "2fa9651f598bab67c56b2a78d9d4247fa5ffd69587c428c33963777e6481aa60"
+                               },
+    "baseline":  {
+                     "sha256":  "65a99e2799db83e7accdb1c6a65c9d91764bf2b03056033fb66811d1bec938af",
+                     "size_bytes":  20388,
+                     "audit":  {
+                                   "generated_by":  "synthetic-retail-report-v1",
+                                   "period_start":  "2026-01-01",
+                                   "period_end_exclusive":  "2026-04-01",
+                                   "order_source":  "orders.sqlite",
+                                   "master_source":  "master.sqlite",
+                                   "source_rows":  13,
+                                   "duplicate_rows":  1,
+                                   "rejected_rows":  3,
+                                   "cancelled_rows":  1,
+                                   "outside_period_rows":  1,
+                                   "included_rows":  7,
+                                   "net_revenue_cents":  41000,
+                                   "net_cost_cents":  20000,
+                                   "gross_profit_cents":  21000,
+                                   "target_cents":  56000,
+                                   "target_cells":  6,
+                                   "missing_target_cells":  0,
+                                   "unique_orders":  6,
+                                   "catalog_rows":  3,
+                                   "target_source_rows":  6,
+                                   "reconciliation":  "PASS",
+                                   "cost_basis":  "current catalog at run; returned units reverse revenue and cost"
+                               },
+                     "monthly":  [
+                                     [
+                                         "2026-01",
+                                         245,
+                                         136,
+                                         109,
+                                         250
+                                     ],
+                                     [
+                                         "2026-02",
+                                         50,
+                                         10,
+                                         40,
+                                         170
+                                     ],
+                                     [
+                                         "2026-03",
+                                         115,
+                                         54,
+                                         61,
+                                         140
+                                     ]
+                                 ],
+                     "categories":  [
+                                        [
+                                            "Accessories",
+                                            150,
+                                            60,
+                                            90
+                                        ],
+                                        [
+                                            "Apparel",
+                                            260,
+                                            140,
+                                            120
+                                        ]
+                                    ],
+                     "monthly_chart_series":  [
+                                                  {
+                                                      "values":  [
+                                                                     245.0,
+                                                                     50.0,
+                                                                     115.0
+                                                                 ],
+                                                      "range":  "Monthly!$B$2:$B$4"
+                                                  },
+                                                  {
+                                                      "values":  [
+                                                                     250.0,
+                                                                     170.0,
+                                                                     140.0
+                                                                 ],
+                                                      "range":  "Monthly!$E$2:$E$4"
+                                                  }
+                                              ],
+                     "native_charts":  3
+                 },
+    "refreshed":  {
+                      "sha256":  "7997fdc0fdf22d43163462e4cb242872bc7fb3636c82a883166869b5ffa5fcfc",
+                      "size_bytes":  20625,
+                      "audit":  {
+                                    "generated_by":  "synthetic-retail-report-v1",
+                                    "period_start":  "2026-01-01",
+                                    "period_end_exclusive":  "2026-04-01",
+                                    "order_source":  "orders.sqlite",
+                                    "master_source":  "master.sqlite",
+                                    "source_rows":  15,
+                                    "duplicate_rows":  1,
+                                    "rejected_rows":  3,
+                                    "cancelled_rows":  1,
+                                    "outside_period_rows":  1,
+                                    "included_rows":  9,
+                                    "net_revenue_cents":  58500,
+                                    "net_cost_cents":  30600,
+                                    "gross_profit_cents":  27900,
+                                    "target_cents":  70000,
+                                    "target_cells":  6,
+                                    "missing_target_cells":  0,
+                                    "unique_orders":  8,
+                                    "catalog_rows":  4,
+                                    "target_source_rows":  6,
+                                    "reconciliation":  "PASS",
+                                    "cost_basis":  "current catalog at run; returned units reverse revenue and cost"
+                                },
+                      "monthly":  [
+                                      [
+                                          "2026-01",
+                                          245,
+                                          140,
+                                          105,
+                                          250
+                                      ],
+                                      [
+                                          "2026-02",
+                                          50,
+                                          8,
+                                          42,
+                                          170
+                                      ],
+                                      [
+                                          "2026-03",
+                                          290,
+                                          158,
+                                          132,
+                                          280
+                                      ]
+                                  ],
+                      "categories":  [
+                                         [
+                                             "Accessories",
+                                             150,
+                                             60,
+                                             90
+                                         ],
+                                         [
+                                             "Apparel",
+                                             370,
+                                             206,
+                                             164
+                                         ],
+                                         [
+                                             "Footwear",
+                                             65,
+                                             40,
+                                             25
+                                         ]
+                                     ],
+                      "monthly_chart_series":  [
+                                                   {
+                                                       "values":  [
+                                                                      245.0,
+                                                                      50.0,
+                                                                      290.0
+                                                                  ],
+                                                       "range":  "Monthly!$B$2:$B$4"
+                                                   },
+                                                   {
+                                                       "values":  [
+                                                                      250.0,
+                                                                      170.0,
+                                                                      280.0
+                                                                  ],
+                                                       "range":  "Monthly!$E$2:$E$4"
+                                                   }
+                                               ],
+                      "native_charts":  3
+                  },
+    "input_readonly_verified":  true,
+    "failure_kept_previous_sha256":  "7997fdc0fdf22d43163462e4cb242872bc7fb3636c82a883166869b5ffa5fcfc",
+    "failure_preserved_previous":  true
+}

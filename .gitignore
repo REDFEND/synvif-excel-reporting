@@ -1,0 +1,11 @@
+﻿.venv/
+.deps/
+.tmp/
+__pycache__/
+*.pyc
+.env
+.env.*
+test-runs/
+demo-runs/
+*.log
+my_report.xlsx
